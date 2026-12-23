@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Currículo Interativo Nicolas Borges</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Fonte moderna do Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <main class="resume-card">
+
+        <!-- Cabeçalho do Perfil -->
+        <header class="profile-header">
+
+            <div class="avatar">
+                <img src="img/foto_perfil.jpeg" alt="Foto de Nicolas Borges Souza">
+            </div>
+
+            <div class="profile-info">
+
+                <h1>Nicolas Borges Souza</h1>
+
+                <p class="role">
+                    Desenvolvedor Front-end / Back-end
+                </p>
+
+                <p>Clique para entrar em contato</p>
+
+                <!-- Links de Contato -->
+                <div class="contact-links">
+
+                    <a href="mailto:nicolasborges736@gmail.com">
+                        nicolasborges736@gmail.com
+                    </a>
+
+                    <span>•</span>
+
+                    <a href="https://linkedin.com/in/nicolas-borges-68569934b" target="_blank"
+                        rel="noopener noreferrer">
+                        LinkedIn
+                    </a>
+
+                    <span>•</span>
+
+                    <a href="https://github.com/Borges0202" target="_blank" rel="noopener noreferrer">
+                        Github
+                    </a>
+
+                    <span>•</span>
+
+                    <a href="https://wa.me/5512981650454" target="_blank" rel="noopener noreferrer">
+                        +5512981650454
+                    </a>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- Sistema de Abas Interativo via CSS -->
+        <div class="tabs-container">
+
+            <!-- Controles invisíveis de rádio -->
+            <input type="radio" name="tab-control" id="tab-experiencia" checked>
+
+            <input type="radio" name="tab-control" id="tab-habilidades">
+
+            <input type="radio" name="tab-control" id="tab-projetos">
+
+
+            <!-- Botões de Navegação -->
+            <nav class="tabs-nav">
+
+                <label for="tab-experiencia" class="tab-button">
+                    Escolaridade
+                </label>
+
+                <label for="tab-habilidades" class="tab-button">
+                    Habilidades
+                </label>
+
+                <label for="tab-projetos" class="tab-button">
+                    Cursos complementares
+                </label>
+
+            </nav>
+
+
+            <!-- Conteúdo das Abas -->
+            <div class="tab-content">
+
+                <!-- Aba 1: Experiência -->
+                <section id="content-experiencia" class="tab-pane">
+
+                    <div class="timeline-item">
+
+                        <span class="date">
+                            2014 - 2026
+                        </span>
+
+                        <h3>
+                            Escola Sesi - 182
+                        </h3>
+
+                        <p>
+                            Formado estudando do 1º ao 9º ano do ensino fundamental e do 1º ao 3º ano do ensino médio.
+                        </p>
+
+                    </div>
+
+
+                    <div class="timeline-item">
+
+                        <span class="date">
+                            2025 - 2026
+                        </span>
+
+                        <h3>
+                            Senai Santos Dumont - Desenvolvimentos de sistemas
+                        </h3>
+
+                        <p>
+                            Desenvolvimento de sistemas, web e mobile, utilizando as linguagens de programação
+                            JavaScript, Java e MySQL, além de frameworks como React.
+                        </p>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Aba 2: Habilidades -->
+                <section id="content-habilidades" class="tab-pane">
+
+                    <div class="skill">
+
+                        <div class="skill-name">
+                            <span>HTML/CSS/JS</span>
+                            <span>75%</span>
+                        </div>
+
+                        <div class="progress-bar">
+                            <div class="fill" style="--width: 75%;"></div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill">
+
+                        <div class="skill-name">
+                            <span>Java</span>
+                            <span>60%</span>
+                        </div>
+
+                        <div class="progress-bar">
+                            <div class="fill" style="--width: 60%;"></div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill">
+
+                        <div class="skill-name">
+                            <span>MySQL</span>
+                            <span>65%</span>
+                        </div>
+
+                        <div class="progress-bar">
+                            <div class="fill" style="--width: 65%;"></div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill">
+
+                        <div class="skill-name">
+                            <span>Inglês</span>
+                            <span>60%</span>
+                        </div>
+
+                        <div class="progress-bar">
+                            <div class="fill" style="--width: 60%;"></div>
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Aba 3: Cursos complementares -->
+                <section id="content-projetos" class="tab-pane">
+
+                    <div class="project-grid">
+
+                        <article class="project-card">
+                            <h4>Excel Básico</h4>
+                            <p>Fundamentos de planilhas, fórmulas, formatação e organização de dados.</p>
+                            <div class="tags">
+                                <span>Planilhas</span>
+                                <span>Produtividade</span>
+                            </div>
+                        </article>
+
+                        <article class="project-card">
+                            <h4>Competência Transversal - Segurança no Trabalho</h4>
+                            <p>Prevenção de riscos, normas de segurança e boas práticas no ambiente profissional.</p>
+                            <div class="tags">
+                                <span>SST</span>
+                                <span>Prevenção</span>
+                            </div>
+                        </article>
+
+                        <article class="project-card">
+                            <h4>Ética na Inteligência Artificial</h4>
+                            <p>Responsabilidade, transparência, vieses e impactos sociais no uso de IA.</p>
+                            <div class="tags">
+                                <span>IA</span>
+                                <span>Ética</span>
+                            </div>
+                        </article>
+
+                        <article class="project-card">
+                            <h4>FLUÊNCIA - FUNDAMENTOS DA INTELIGÊNCIA ARTIFICIAL</h4>
+                            <p>Conceitos essenciais, aplicações práticas e evolução das tecnologias de IA.</p>
+                            <div class="tags">
+                                <span>IA</span>
+                                <span>Fundamentos</span>
+                            </div>
+                        </article>
+
+                        <article class="project-card">
+                            <h4>Desvendando a Descarbonização</h4>
+                            <p>Estratégias de redução de emissões de carbono e transição para baixo carbono.</p>
+                            <div class="tags">
+                                <span>Sustentabilidade</span>
+                                <span>Clima</span>
+                            </div>
+                        </article>
+
+                        <article class="project-card">
+                            <h4>Por dentro da Segurança Cibernética</h4>
+                            <p>Proteção de sistemas, ameaças digitais, defesa de dados e boas práticas de segurança.</p>
+                            <div class="tags">
+                                <span>Cybersecurity</span>
+                                <span>Segurança</span>
+                            </div>
+                        </article>
+
+                        <article class="project-card">
+                            <h4>Desvendando a Indústria 4.0</h4>
+                            <p>Automação, conectividade, IoT e transformação digital nos processos industriais.</p>
+                            <div class="tags">
+                                <span>Indústria 4.0</span>
+                                <span>Automação</span>
+                            </div>
+                        </article>
+
+                        <article class="project-card">
+                            <h4>Empreender SENAI</h4>
+                            <p>Desenvolvimento de mentalidade empreendedora, planejamento e validação de ideias.</p>
+                            <div class="tags">
+                                <span>Empreendedorismo</span>
+                                <span>SENAI</span>
+                            </div>
+                        </article>
+
+                        <article class="project-card">
+                            <h4>Desvendando o ESG</h4>
+                            <p>Práticas ambientais, sociais e de governança aplicadas às organizações.</p>
+                            <div class="tags">
+                                <span>ESG</span>
+                                <span>Governança</span>
+                            </div>
+                        </article>
+
+                        <article class="project-card">
+                            <h4>Fundamentos da Gestão de Projetos Aplicados na Indústria</h4>
+                            <p>Planejamento, escopo, cronograma e execução de projetos no contexto industrial.</p>
+                            <div class="tags">
+                                <span>Gestão</span>
+                                <span>Projetos</span>
+                            </div>
+                        </article>
+
+                        <article class="project-card">
+                            <h4>Design Thinking</h4>
+                            <p>Abordagem centrada no usuário para ideação, prototipagem e resolução de problemas.</p>
+                            <div class="tags">
+                                <span>UX/UI</span>
+                                <span>Inovação</span>
+                            </div>
+                        </article>
+
+                        <article class="project-card">
+                            <h4>Gestão do tempo</h4>
+                            <p>Priorização de tarefas, foco e organização para maior produtividade diária.</p>
+                            <div class="tags">
+                                <span>Produtividade</span>
+                                <span>Organização</span>
+                            </div>
+                        </article>
+
+                        <article class="project-card">
+                            <h4>Geração de Valor Circular e Modelos de Negócios</h4>
+                            <p>Economia circular, reaproveitamento de recursos e criação de negócios sustentáveis.</p>
+                            <div class="tags">
+                                <span>Economia Circular</span>
+                                <span>Negócios</span>
+                            </div>
+                        </article>
+
+                        <article class="project-card">
+                            <h4>Cidadania Digital e Uso Consciente da Internet</h4>
+                            <p>Privacidade, comportamento ético online e navegação segura nas redes.</p>
+                            <div class="tags">
+                                <span>Cidadania Digital</span>
+                                <span>Privacidade</span>
+                            </div>
+                        </article>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</body>
+
+</html>
